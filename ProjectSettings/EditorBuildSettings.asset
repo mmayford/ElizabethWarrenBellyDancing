@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Belly Dancing Mini Game/Scenes/Belly Dancing Home Screen.unity
+    guid: e3fe692c4f95dac44944cb6059aadfef
+  - enabled: 1
+    path: Assets/Belly Dancing Mini Game/Scenes/Music Selection.unity
+    guid: f5b6266bdaf127a459b8e60cf38fded2
+  - enabled: 1
+    path: Assets/Belly Dancing Mini Game/Scenes/Rules.unity
+    guid: 03b6f7c6f7700434a8ffb5510d05edac
+  - enabled: 1
+    path: Assets/Belly Dancing Mini Game/Scenes/Belly Dancing Competitive.unity
+    guid: 6b7aadea82f321f41a317b550d0c137b
+  - enabled: 1
+    path: Assets/Belly Dancing Mini Game/Scenes/Belly Dancing Creative.unity
+    guid: fce77beaae8ea4d4891b590cc40c74ed
+  - enabled: 1
+    path: Assets/Belly Dancing Mini Game/Scenes/Belly Dancing Score Sceen.unity
+    guid: 628f77aa91bc4f24f9ccf05ff79bab69
+  - enabled: 1
+    path: Assets/Belly Dancing Mini Game/Scenes/Creative Controls Menu.unity
+    guid: a45575ea7ad453542a24b092b5268f27
+  m_configObjects: {}
